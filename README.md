@@ -122,11 +122,8 @@ Building scalable backend systems, enterprise integrations, and intelligent AI-p
 ## 🤝 Let's Connect
 
 <p align="left">
-<a href="[https://www.linkedin.com/](https://www.linkedin.com/in/owais-yameen-programmer/)">
+<a href="https://www.linkedin.com/in/owais-yameen-programmer/">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
-</a>
-<a href="mailto:owaisyameeniq@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 <a href="https://twitter.com/yameen_owais" target="_blank">
 <img src="https://img.shields.io/badge/Twitter-Follow-1DA1F2?style=for-the-badge&logo=twitter"/>
