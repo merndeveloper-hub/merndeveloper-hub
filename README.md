@@ -7,10 +7,14 @@ Building scalable backend systems, enterprise integrations, and intelligent AI-p
 - 💼 Working on **Fintech, Digital Banking & Enterprise Integration Solutions**
 - 🤖 Exploring **Generative AI, LLMs, RAG & AI Agents**
 - 🧠 Learning and building with **LangChain, LangGraph, MCP & Vector Databases**
-- ⚙️ Experienced in **Node.js, TypeScript, Microservices & API Development**
-- ☁️ Working with **AWS, Docker, Kubernetes & CI/CD**
-- 🎓 Master's in Data Engineering – NED University
-- 💬 Ask me about Backend Engineering, Banking Integrations, Microservices, API Gateways and DevOps.
+- ⚙️ Experienced in **Node.js, TypeScript, Java, Spring Boot, Hibernate & Microservices**
+- 💻 Skilled in **React.js, Next.js, React Native & Full Stack Application Development**
+- 🗄️ Experienced in **SQL, PostgreSQL, MySQL, MS SQL Server, Oracle & MongoDB**
+- ☁️ Certified AWS Developer | Working with **AWS, Docker, Kubernetes, Jenkins & Terraform**
+- 📊 Experienced in **Grafana, Prometheus, ELK Stack & Website/Application Monitoring**
+- 🔗 Experienced in **REST APIs, API Gateways, Kong, Keycloak, OAuth 2.0 & RabbitMQ**
+- 🎓 Master's in **Data Engineering – NED University**
+- 💬 Ask me about **Backend Engineering, Java, Spring Boot, Node.js, Databases, Banking Integrations, Microservices, Cloud, DevOps & Generative AI**
 - 📫 Reach me: **owaisyameeniq@gmail.com**
 
 ---
